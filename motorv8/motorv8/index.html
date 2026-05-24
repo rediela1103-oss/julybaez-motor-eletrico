@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  
+  <!-- Encabezado con información del sitio, titulo y librerias Javascript que usa la etiqueta model-viewer -->  
+  <head>
+      <meta charset="utf-8">
+      <meta name="description" content="A-Frame model-viewer">
+      <title>Motor V8</title>
+	    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+	    <script nomodule src="https://unpkg.com/@google/model-viewer/dist/model-viewer-legacy.js"></script>
+ 
+  </head>
+  
+  <!-- Para establecer el tamaño del lienzo donde se ubicara el objeto 3D -->
+  <style> 
+      #modelViewer{
+        width: 100%; /* Ocupa todo el ancho disponible */
+        height: 1080px;
+      }
+  </style>
+  
+  
+  <body>
+  <!-- Creditos al autor-->
+    "Disassembled V8 Engine Block" by <a target="_blank" href="https://skfb.ly/6RyIT">Tomaso</a>
+    is licensed under <a target="_blank" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution.</a>
+    
+    
+    <model-viewer id="modelViewer"
+            src="./obj/electric_motor.glb"           
+            ios-src="./obj/Disassembled_V8_Engine_Block.usdz"
+                  camera-controls 
+                  autoplay
+                  > 
+    </model-viewer>
+    
+  </body>
+</html>
